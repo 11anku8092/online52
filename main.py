@@ -23,7 +23,7 @@ except ImportError:
 # 🌟 GLOBAL HARDCODED DEVICE ID (Fix for 4101 Error)
 # ==========================================
 # Ab poora script (Token Refresh + WebSocket) sirf isi ek Device ID ka use karega
-HARDCODED_DEVICE_ID = "3ca2018981b2b3ddf70ebc605e8deb04"
+HARDCODED_DEVICE_ID = "561cd63b285b80114c261d7ed437621c"
 
 # ==========================================
 # 🌐 1. FLASK SERVER & DYNAMIC ROOM API
